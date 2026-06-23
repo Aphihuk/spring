@@ -1,0 +1,13 @@
+spring:
+  jpa:
+    show-sql: true
+
+phajay:
+  base-url: https://payment-gateway.phajay.co
+  secret-key: ${PHAJAY_SECRET_KEY}
+  success-url: http://localhost:5173/payment/success
+  cancel-url: http://localhost:5173/payment/cancel
+
+jwt:
+  secret: ${JWT_SECRET}
+  expiration-ms: 86400000

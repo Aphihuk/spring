@@ -1,0 +1,12 @@
+-- Seed admin user (password: admin123)
+INSERT IGNORE INTO users (name, email, password_hash, role, created_at)
+VALUES ('Admin', 'admin@labshop.com', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'ADMIN', NOW());
+
+-- Seed sample products
+INSERT IGNORE INTO products (name, description, price, image_url, stock, created_at)
+VALUES
+('Wireless Mouse', 'Ergonomic wireless mouse with USB receiver', 150000, 'https://placehold.co/400x300?text=Mouse', 50, NOW()),
+('Mechanical Keyboard', 'RGB mechanical keyboard with blue switches', 450000, 'https://placehold.co/400x300?text=Keyboard', 30, NOW()),
+('USB-C Hub', '7-in-1 USB-C hub with HDMI, USB, SD card', 250000, 'https://placehold.co/400x300?text=USB+Hub', 40, NOW()),
+('Webcam 1080p', 'Full HD webcam with built-in microphone', 350000, 'https://placehold.co/400x300?text=Webcam', 20, NOW()),
+('Laptop Stand', 'Adjustable aluminum laptop stand', 200000, 'https://placehold.co/400x300?text=Stand', 35, NOW());
